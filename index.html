@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explorador de Sólidos Geométricos</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+</head>
+<body>
+  <header class="topo">
+    <h1>Explorador de Sólidos Geométricos</h1>
+    <p>Veja as Figuras Geométricas 3D junto com sua planificação para demonstração dos sólidos desmontados.</p>
+  </header>
+
+  <nav class="menu-solidos" aria-label="Escolha um sólido">
+    <button class="btn-solido ativo" data-solido="cubo">Cubo</button>
+    <button class="btn-solido" data-solido="paralelepipedo">Paralelepípedo</button>
+    <button class="btn-solido" data-solido="cilindro">Cilindro</button>
+    <button class="btn-solido" data-solido="cone">Cone</button>
+    <button class="btn-solido" data-solido="prismaTriangular">Prisma Triangular</button>
+  </nav>
+
+  <main class="container-principal">
+    <section class="painel-info">
+      <div class="card">
+        <h2 id="titulo-solido">Cubo</h2>
+        <p id="descricao-solido" class="descricao"></p>
+      </div>
+
+      <div class="card">
+        <h3>Alterar Dimensões:</h3>
+        <div id="controles-dimensoes" class="controles-grid"></div>
+      </div>
+
+      <div class="card">
+        <h3>Propriedades Geométricas:</h3>
+        <ul id="lista-propriedades" class="lista-props"></ul>
+      </div>
+    </section>
+
+    <!-- Coluna da Direita: Visualização 3D e Planificação 2D Completa -->
+    <section class="painel-visual">
+      <div class="card visual-box">
+        <div class="visual-header">
+          <h3>Visualização 3D das Figuras Geométricas:</h3>
+          <span class="dica">Arraste para girar a figura.</span>
+        </div>
+        <div id="canvas-3d-container"></div>
+      </div>
+
+      <div class="card visual-box">
+        <div class="visual-header">
+          <h3 id="titulo-planificacao">Planificação das Figuras Geométricas:</h3>
+        </div>
+        <div id="planificacao-container"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
