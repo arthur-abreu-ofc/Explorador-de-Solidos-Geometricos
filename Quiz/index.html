@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz de Planificações Geométricas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <h1>Quiz de Planificações</h1>
+    <p>Teste seus conhecimentos identificando os sólidos geométricos através de suas planificações.</p>
+  </header>
+
+  <main class="quiz-container">
+
+    <a href="../index.html" class="voltar">← Voltar ao explorador</a>
+
+    <section class="quiz-card" id="area-quiz">
+
+      <div class="quiz-topo">
+        <span id="numero-pergunta">PERGUNTA 1 DE 3</span>
+        <span id="pontuacao">0 acertos</span>
+      </div>
+
+      <div class="barra-progresso">
+        <div id="progresso"></div>
+      </div>
+
+      <h2 id="pergunta">
+        Observe a planificação abaixo. Qual sólido geométrico ela representa?
+      </h2>
+
+      <div id="imagem-planificacao" class="imagem-planificacao"></div>
+
+      <div id="alternativas" class="alternativas"></div>
+
+      <div id="feedback" class="feedback" aria-live="polite"></div>
+
+      <button id="btn-confirmar" class="btn-principal" disabled>
+        Confirmar resposta
+      </button>
+
+      <button id="btn-proxima" class="btn-principal" hidden>
+        Próxima pergunta →
+      </button>
+
+    </section>
+
+    <section class="resultado-card" id="resultado" hidden>
+      <div class="resultado-icone">★</div>
+      <h2>Quiz finalizado!</h2>
+      <p id="mensagem-resultado"></p>
+      <div class="resultado-pontos" id="resultado-pontos"></div>
+
+      <button id="btn-refazer" class="btn-principal">
+        Refazer quiz
+      </button>
+
+      <a href="../index.html" class="btn-secundario">
+        Voltar ao explorador
+      </a>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
